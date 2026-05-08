@@ -1,0 +1,15 @@
+# Ignore Virtual Environment
+venv/
+env/
+
+# Ignore Google API Credentials and Tokens
+credentials.json
+token.pickle
+
+# Ignore Local Database and CSVs
+mail_manager.db
+unsubs.csv
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
